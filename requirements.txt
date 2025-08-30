@@ -1,0 +1,12 @@
+streamlit>=1.33
+transformers>=4.40
+torch
+sentencepiece
+accelerate
+PyMuPDF
+python-docx
+spacy>=3.7
+blackstone
+st-annotated-text
+bert-extractive-summarizer
+safetensors
